@@ -11,6 +11,7 @@
 ![JavaScript](https://shields.io)
 ![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=for-the-badge&logo=python)
 ![VB.NET](https://img.shields.io/badge/VB.NET-Expert-512BD4?style=for-the-badge)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=unity&logoColor=white)
 
 ![UiPath](https://img.shields.io/badge/UiPath-Expert-orange?style=for-the-badge)
 ![BluePrism](https://img.shields.io/badge/BluePrism-Expert-blue?style=for-the-badge)
