@@ -8,7 +8,7 @@
 
 ---
 
-![JavaScript](https://img.shields.io/badge/JavaScript-Expert-3776AB?style=for-the-badge&logo=javascript)
+![JavaScript](https://img.shields.io/badge/JavaScript-Expert-F7DF1E?style=for-the-badge&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Expert-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-Expert-3776AB?style=for-the-badge&logo=react)
 
