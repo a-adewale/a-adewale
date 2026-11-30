@@ -30,7 +30,8 @@
 
 # 💡 About Me
 
-- 🏗 Building intelligent systems with software, automation and AI  
+- 🏗 Building intelligent systems with software, automation and AI
+- 🧪 learn → test → break → fix → repeat
 - 🤖 Enterprise automation expert across UiPath, Blue Prism and Power Automate  
 - 🧠 AI Engineer building LLM-powered systems
 
@@ -85,7 +86,7 @@ Enterprise Automation
 
 ## ⚡ Philosophy
 
-### *Build systems that create leverage.*
+### *learn → test → break → fix → repeat*
 
 
 </div>
