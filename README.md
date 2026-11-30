@@ -6,7 +6,6 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?color=00C2FF&size=28&center=true&vCenter=true&width=1200&lines=FullStack Developer +Founder;The+Right+Conversations+Refine+Systems+and+Strengthen+Architecture" />
 
----
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-Expert-3776AB?style=for-the-badge&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Expert-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
