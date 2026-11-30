@@ -10,6 +10,7 @@
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-Expert-3776AB?style=for-the-badge&logo=javascript)
 ![TypeScript](https://img.shields.io/badge/TypeScript-Expert-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-Expert-3776AB?style=for-the-badge&logo=react)
 
 ![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=for-the-badge&logo=python)
 ![VB.NET](https://img.shields.io/badge/VB.NET-Expert-512BD4?style=for-the-badge)
