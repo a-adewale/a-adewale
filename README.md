@@ -8,7 +8,8 @@
 
 ---
 
-![JavaScript](https://shields.io)
+![JavaScript]([https://shields.io](https://img.shields.io/badge/JavaScript-Expert-3776AB?style=for-the-badge&logo=javascript))
+![TypeScript](https://img.shields.io/badge/TypeScript-Expert-3776AB?style=for-the-badge&logo=typescript)
 ![Python](https://img.shields.io/badge/Python-Expert-3776AB?style=for-the-badge&logo=python)
 ![VB.NET](https://img.shields.io/badge/VB.NET-Expert-512BD4?style=for-the-badge)
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat&logo=unity&logoColor=white)
