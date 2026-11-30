@@ -22,9 +22,6 @@
 
 ---
 
-[![GitHub](https://img.shields.io/badge/GitHub-a-adewale-181717?style=for-the-badge&logo=github)]((https://github.com/a-adewale)
-
-
 [![Community](https://img.shields.io/badge/AIEV-Community-00b894?style=for-the-badge)](https://rockae.com/community/aiev)
 
 </div>
