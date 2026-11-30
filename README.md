@@ -22,5 +22,74 @@
 
 ---
 
+[![GitHub](https://img.shields.io/badge/GitHub-MasterOfLogic1-181717?style=for-the-badge&logo=github)]((https://github.com/a-adewale)
+
+
+[![Community](https://img.shields.io/badge/AIEV-Community-00b894?style=for-the-badge)](https://rockae.com/community/aiev)
+
+</div>
+
+---
+
+# 💡 About Me
+
+- 🏗 Building intelligent systems with software, automation and AI  
+- 🤖 Enterprise automation expert across UiPath, Blue Prism and Power Automate  
+- 🧠 AI Engineer building LLM-powered systems
+- 🌍 Growing the **AIEV Community** around AI and innovation  
+
+---
+
+# ⚙️ Core Expertise
+
+```text
+JS            Expert
+C#            Expert
+Python        Expert
+VB.NET        Expert
+
+UiPath        Expert
+Blue Prism    Expert
+Power Automate Expert
+
+AI Engineering
+System Design
+Enterprise Automation
+```
+
+---
+
+# 🏆 Impact
+
+✨ 15+ Enterprise Automation Bots  
+✨ Reusable Developer Libraries  
+  
+
+---
+
+# 📈 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=a-adewale&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=a-adewale&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+# 🔥 Current Focus
+
+- AI Agents  
+- LLM Applications  
+- Distributed Compute  
+- Cloud AI IDEs  
+- Advanced Automation Architecture  
+
+---
+
+<div align="center">
+
+## ⚡ Philosophy
+
+### *Build systems that create leverage.*
+
 
 </div>
