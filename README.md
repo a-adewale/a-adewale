@@ -22,7 +22,7 @@
 
 ---
 
-[![GitHub](https://img.shields.io/badge/GitHub-MasterOfLogic1-181717?style=for-the-badge&logo=github)]((https://github.com/a-adewale)
+[![GitHub](https://img.shields.io/badge/GitHub-a-adewale-181717?style=for-the-badge&logo=github)]((https://github.com/a-adewale)
 
 
 [![Community](https://img.shields.io/badge/AIEV-Community-00b894?style=for-the-badge)](https://rockae.com/community/aiev)
@@ -36,7 +36,6 @@
 - 🏗 Building intelligent systems with software, automation and AI  
 - 🤖 Enterprise automation expert across UiPath, Blue Prism and Power Automate  
 - 🧠 AI Engineer building LLM-powered systems
-- 🌍 Growing the **AIEV Community** around AI and innovation  
 
 ---
 
