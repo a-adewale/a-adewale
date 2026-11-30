@@ -4,7 +4,7 @@
 
 ### Software Engineer • Automation Expert • AI Engineer • FullStack Engineer
 
-<img src="https://readme-typing-svg.herokuapp.com?color=00C2FF&size=28&center=true&vCenter=true&width=1200&lines=FullStack Developer +Founder;The+Right+Conversations+Refine+Systems+and+Strengthen+Architecture" />
+<img src="https://readme-typing-svg.herokuapp.com?color=00C2FF&size=28&center=true&vCenter=true&width=1200&lines=Technical+Founder;The+Right+Conversations+Refine+Systems+and+Strengthen+Architecture" />
 
 ---
 
